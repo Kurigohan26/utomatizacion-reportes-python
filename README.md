@@ -1,15 +1,37 @@
-# Automatización de Reportes (Python a MySQL)
+# Automatización de Reportes con Python y MySQL
 
-Este es un proyecto práctico de automatización que desarrollé para agilizar la carga de reportes diarios.
+## 🚀 Descripción
+Este proyecto automatiza el procesamiento y carga de reportes diarios en una base de datos, eliminando tareas manuales repetitivas y reduciendo errores.
 
-## ¿Qué hace este script?
-- Lee datos desde un archivo **CSV**.
-- Conecta con una base de datos **MySQL** local.
-- Clasifica automáticamente la **Prioridad** del reporte según su estado.
-- Añade una **Marca de tiempo** (Timestamp) para registro de auditoría.
+## 🧩 Problema que resuelve
+Muchas empresas manejan reportes en archivos CSV que deben cargarse manualmente en sistemas o bases de datos, lo cual consume tiempo y es propenso a errores.
 
-## Tecnologías utilizadas
-- **Python 3.12**
-- **Pandas** (Tratamiento de datos)
-- **SQLAlchemy & PyMySQL** (Conexión a base de datos)
-- **MySQL Workbench** (Almacenamiento y consultas)
+## ✅ Solución
+Este script:
+- Lee datos automáticamente desde archivos CSV
+- Procesa y limpia la información
+- Clasifica la prioridad de cada registro según su estado
+- Inserta los datos en una base de datos MySQL
+- Añade marcas de tiempo para auditoría
+
+## 💼 Casos de uso
+- Automatización de reportes empresariales
+- Carga masiva de datos
+- Procesamiento de información diaria
+- Integración de datos entre sistemas
+
+## ⚙️ Tecnologías utilizadas
+- Python 3
+- Pandas
+- SQLAlchemy
+- PyMySQL
+- MySQL
+
+## ▶️ Cómo usar
+1. Configurar la conexión a la base de datos
+2. Colocar el archivo CSV en la carpeta del proyecto
+3. Ejecutar el script
+4. Los datos se cargarán automáticamente en la base de datos
+
+## 📌 Nota
+Este proyecto puede adaptarse a diferentes estructuras de datos y necesidades empresariales.
